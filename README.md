@@ -4,7 +4,7 @@
 
 ModelScope is a browser-based workspace for comparing a baseline with measurements. Its linked plots, residuals, and source rows help students inspect whether disagreement is systematic and what the observations support.
 
-[Open ModelScope](https://modelscope-ten.vercel.app/) · [Try the spring example](https://modelscope-ten.vercel.app/workspace?experiment=spring-hooke) · [Methodology](docs/methodology.md) · [Release verification](docs/release-verification.md)
+[Open ModelScope](https://modelscope-ten.vercel.app/) · [Try the spring example](https://modelscope-ten.vercel.app/workspace?experiment=spring-hooke) · [Watch the demo](https://www.youtube.com/watch?v=M9WO1XN6phc) · [Methodology](docs/methodology.md) · [Release verification](docs/release-verification.md)
 
 ![ModelScope spring experiment with linked measurements and evidence](docs/submission/assets/04-spring-analysis.jpg)
 
