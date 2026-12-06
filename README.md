@@ -8,6 +8,8 @@ ModelScope is a browser-based workspace for comparing a baseline with measuremen
 
 ![ModelScope spring experiment with linked measurements and evidence](docs/submission/assets/04-spring-analysis.jpg)
 
+**ImpactHack 2026** awarded ModelScope 2nd Place overall and Best Data & Analytics. [Devpost award record](https://devpost.com/software/modelscope-y1mr73)
+
 ## What you can investigate
 
 | Example | Baseline |
